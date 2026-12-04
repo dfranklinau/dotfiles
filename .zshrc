@@ -3,7 +3,7 @@
 autoload -Uz compinit
 
 # Enable coloured output across the prompt and commands.
-alias ls="ls --color"
+alias ls="ls --color=auto"
 
 # Set up auto completion.
 compinit
